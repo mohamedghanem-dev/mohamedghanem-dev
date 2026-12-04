@@ -22,7 +22,7 @@ AI writes a large part of the code. I keep the decisions: architecture, security
 
 <br/>
 
-<img src="./assets/h-ai.svg" alt="01 Building with AI" width="100%"/>
+<img src="./assets/h-ai-v2.svg" alt="01 Building with AI" width="100%"/>
 
 <p>Not a tool list. This is what I actually shipped with each one.</p>
 
@@ -49,7 +49,7 @@ AI writes a large part of the code. I keep the decisions: architecture, security
 
 <br/>
 
-<img src="./assets/h-nitro.svg" alt="02 Nitro Code" width="100%"/>
+<img src="./assets/h-nitro-v2.svg" alt="02 Nitro Code" width="100%"/>
 
 <a href="https://github.com/mohamedghanem-dev/nitrocode"><img src="./assets/nitro.svg" alt="Nitro Code: a desktop AI coding agent, forked from OpenCode" width="100%"/></a>
 
@@ -64,13 +64,13 @@ AI writes a large part of the code. I keep the decisions: architecture, security
 
 <br/>
 
-<img src="./assets/h-stack.svg" alt="03 Stack" width="100%"/>
+<img src="./assets/h-stack-v2.svg" alt="03 Stack" width="100%"/>
 
-<img src="./assets/stack.svg" alt="TypeScript, React, Next.js, Tailwind, Node.js, Python, Postgres, Supabase, Flutter, Electron, Cloudflare, Docker, n8n, Git" width="100%"/>
+<img src="./assets/stack-v2.svg" alt="TypeScript, React, Next.js, Tailwind, Node.js, Python, Postgres, Supabase, Flutter, Electron, Cloudflare, Docker, n8n, Git" width="100%"/>
 
 <br/>
 
-<img src="./assets/h-work.svg" alt="04 Featured work" width="100%"/>
+<img src="./assets/h-work-v2.svg" alt="04 Featured work" width="100%"/>
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -84,7 +84,7 @@ AI writes a large part of the code. I keep the decisions: architecture, security
 
 <br/>
 
-<img src="./assets/h-contact.svg" alt="05 Let's build" width="100%"/>
+<img src="./assets/h-contact-v2.svg" alt="05 Let's build" width="100%"/>
 
 <div align="center">
 <br/>
