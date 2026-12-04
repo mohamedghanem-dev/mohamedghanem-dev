@@ -1,122 +1,92 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Mohamed Ghanem — Full-Stack Developer & Software Engineer" width="100%"/>
-
-<br/>
-
-<a href="mailto:mohamedghanemfs99@gmail.com?subject=Project%20inquiry"><img src="https://img.shields.io/badge/Hire_me-mohamedghanemfs99%40gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1020"/></a>
-<img src="https://img.shields.io/badge/Based_in-Egypt-34d399?style=for-the-badge&labelColor=0b1020"/>
-<img src="https://img.shields.io/badge/Status-Open_for_projects-818cf8?style=for-the-badge&labelColor=0b1020"/>
-<img src="https://komarev.com/ghpvc/?username=mohamedghanem-dev&label=Profile+views&style=for-the-badge&color=0b1020&labelColor=111a33"/>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=820&height=45&lines=I+build+websites%2C+stores+and+SaaS+platforms;Flutter+%26+Android+apps+for+real+businesses;Windows+%26+Linux+desktop+software%2C+offline-first;n8n+automations+%26+Telegram+bots;Open+source%2C+APIs+and+AI-assisted+engineering" alt="typing"/>
+<img src="./assets/hero.svg" alt="Mohamed Ghanem, Full-Stack Developer building with AI" width="100%"/>
 
 </div>
 
----
+<br/>
 
-### 👋 About
-
-I'm **Mohamed Ghanem**, a Full-Stack Developer & Software Engineer from Egypt. I turn business needs into software people actually use: **management systems, online stores, SaaS products, mobile and desktop apps, bots and automation**. I ship a project almost every day, and I use AI tooling to pick up any language or stack fast, while keeping full control over architecture and code quality.
+<p align="center">
+I turn business needs into software people use: <b>SaaS products, management systems, stores, mobile and desktop apps, bots and automation</b>.<br/>
+AI writes a large part of the code. I keep the decisions: architecture, security, quality.
+</p>
 
 <details>
 <summary><b>🇪🇬 نبذة بالعربي</b></summary>
 <div dir="rtl">
 
-أنا **محمد غانم**، مطور Full-Stack ومهندس برمجيات من مصر. بحوّل احتياج الشغل لبرنامج حقيقي بيتستخدم: **مواقع ومتاجر إلكترونية، منصات SaaS، سيستمات إدارة، تطبيقات موبايل (Flutter / Android)، برامج ديسكتوب للويندوز ولينكس، بوتات تيليجرام وأتمتة n8n، وAPIs**. بشتغل على المشاريع المفتوحة المصدر وبرفع مشروع جديد باستمرار، وبستخدم الذكاء الاصطناعي عشان أتعلم وأنفّذ بأي لغة أو تقنية بسرعة وبجودة احترافية.
-
-للتواصل: mohamedghanemfs99@gmail.com
+أنا **محمد غانم**، مطور Full-Stack من مصر. بحوّل احتياج الشغل لبرنامج حقيقي بيتستخدم: منصات SaaS وسيستمات إدارة ومتاجر وتطبيقات موبايل وديسكتوب وبوتات وأتمتة. بشتغل بأدوات الذكاء الاصطناعي كل يوم، وهي بتكتب جزء كبير من الكود وأنا بحافظ على القرارات: التصميم والأمان والجودة.
 
 </div>
 </details>
 
----
+<br/>
 
-### 🧩 What I build
+<img src="./assets/h-ai.svg" alt="01 Building with AI" width="100%"/>
 
-<img src="./assets/services.svg" alt="What I build" width="100%"/>
+<p>Not a tool list. This is what I actually shipped with each one.</p>
 
----
+<img src="./assets/ai-stack.svg" alt="What I built with Instinct, Muse, opencode, Supabase, Cloudflare and n8n" width="100%"/>
 
-### 🛠️ Tech arsenal
+<br/>
 
-<p align="center">
-<b>Frontend</b><br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,threejs"/><br/><br/>
-<b>Backend &amp; Databases</b><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,cpp,postgres,mysql,sqlite,supabase,firebase"/><br/><br/>
-<b>Mobile &amp; Desktop</b><br/>
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,electron,linux"/><br/><br/>
-<b>DevOps &amp; Cloud</b><br/>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,netlify,cloudflare,docker"/><br/><br/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-</p>
+<img src="./assets/workflow.svg" alt="My workflow: Define, Spec, Generate, Audit, Polish, Deploy, Document" width="100%"/>
 
----
+<details>
+<summary><b>How each step works</b></summary>
 
-### 🚀 Featured projects
+| Step | What happens |
+|---|---|
+| **Define** | One sentence: who it is for and the one problem it solves |
+| **Spec** | AI writes a short spec: pages, data model, edge cases |
+| **Generate** | A coding agent scaffolds the base code |
+| **Audit** | A second AI reviews security, bugs and missing states |
+| **Polish** | Design, animation, mobile, empty states |
+| **Deploy** | Free hosting, secrets in env vars, custom domain |
+| **Document** | README, screenshots, live link, then repeat |
 
-<!-- EDIT: replace the repo names/links below with your 6 best repos, then pin the same 6 on your profile -->
+</details>
+
+<br/>
+
+<img src="./assets/h-nitro.svg" alt="02 Nitro Code" width="100%"/>
+
+<a href="https://github.com/mohamedghanem-dev/nitrocode"><img src="./assets/nitro.svg" alt="Nitro Code: a desktop AI coding agent, forked from OpenCode" width="100%"/></a>
+
+| Repo | What it is | Language | Last push |
+|---|---|---|---|
+| [**nitrocode**](https://github.com/mohamedghanem-dev/nitrocode) | Desktop AI coding agent, fork of OpenCode | TypeScript | Nov 2026 |
+| [**nitrocode-web**](https://github.com/mohamedghanem-dev/nitrocode-web) | Web side of Nitro Code | Web | Nov 2026 |
+| [**nitrocode-mobile**](https://github.com/mohamedghanem-dev/nitrocode-mobile) | Mobile experiments for Nitro Code | TypeScript | Sep 2026 |
+| [**nt-code**](https://github.com/mohamedghanem-dev/nt-code) | Early coding-agent prototype | TypeScript | Sep 2026 |
+| [**lecture-ai**](https://github.com/mohamedghanem-dev/lecture-ai) | AI helper for lectures | Kotlin | Sep 2026 |
+| [**qureo-bot**](https://github.com/mohamedghanem-dev/qureo-bot) | Telegram bot | Python | Nov 2026 |
+
+<br/>
+
+<img src="./assets/h-stack.svg" alt="03 Stack" width="100%"/>
+
+<img src="./assets/stack.svg" alt="TypeScript, React, Next.js, Tailwind, Node.js, Python, Postgres, Supabase, Flutter, Electron, Cloudflare, Docker, n8n, Git" width="100%"/>
+
+<br/>
+
+<img src="./assets/h-work.svg" alt="04 Featured work" width="100%"/>
+
 | Project | What it does | Stack |
 |---|---|---|
-| [**TurboStore**](https://github.com/mohamedghanem-dev/TurboStore) | High-performance online store, offline-capable PWA, WhatsApp ordering | React · PWA |
-| [**Edu-CRM**](https://github.com/mohamedghanem-dev/Edu-CRM) | Training-center management with role-based access and dashboards | Supabase · PostgreSQL |
-| [**Clinic System**](https://github.com/mohamedghanem-dev/) | Clinic management: patients, bookings, reports | Full-stack |
-| [**Windows Desktop Suite**](https://github.com/mohamedghanem-dev/) | Offline business apps (POS, centers, installments) packaged as EXE | Electron · TypeScript |
+| [**Kalima Studio**](https://github.com/instinctai-dev/kalima-studio) | Arabic subtitles and reels studio that runs fully in the browser ([live](https://instinctai-dev.github.io/kalima-studio/)) | Whisper · WebGPU |
+| [**BotForge**](https://github.com/instinctai-dev/botforge) | No-code Telegram bot builder with a visual flow editor ([live](https://instinctai-dev.github.io/botforge/)) | Cloudflare Workers |
+| [**Rakiza ERP**](https://github.com/instinctai-dev/rakiza-erp) | Factory management system, Arabic and English ([live](https://instinctai-dev.github.io/rakiza-erp/)) | Supabase · PWA |
+| [**Mawid**](https://github.com/instinctai-dev/mawid-booking) | Appointment booking SaaS for clinics and salons ([live](https://instinctai-dev.github.io/mawid-booking/)) | Web · SaaS |
+| [**Dukkan**](https://github.com/instinctai-dev/dukkan) | Turn WhatsApp into a store: catalog, shareable link, orders dashboard ([live](https://instinctai-dev.github.io/dukkan/)) | Supabase · PWA |
+| [**Fawateer**](https://github.com/instinctai-dev/fawateer) | Arabic invoicing and accounting for small businesses ([demo](https://instinctai-dev.github.io/fawateer/?demo)) | Web · PDF |
+| **Windows desktop suite** | Offline business apps: [pharmacy](https://github.com/instinctai-dev/mediplus-pharmacy), [education](https://github.com/instinctai-dev/edumanage-desktop), [retail POS](https://github.com/instinctai-dev/mallpos-desktop), [service center](https://github.com/instinctai-dev/service-center-desktop), [clinic](https://github.com/instinctai-dev/careclinic-desktop) | Electron · SQLite |
 
-### 🕒 Latest projects (auto-updated daily)
-
-<!--RECENT:START-->
-| Project | What it is | Stack | Updated |
-|---|---|---|---|
-| [**hilink-control**](https://github.com/mohamedghanem-dev/hilink-control) | — | `Dart` | 2026-12-03 |
-| [**nitrocode**](https://github.com/mohamedghanem-dev/nitrocode) | The open source coding agent. | `TypeScript` | 2026-11-15 |
-| [**nitrocode-web**](https://github.com/mohamedghanem-dev/nitrocode-web) | — | `—` | 2026-11-15 |
-| [**qureo-bot**](https://github.com/mohamedghanem-dev/qureo-bot) | — | `Python` | 2026-11-10 |
-| [**Education-center-crm**](https://github.com/mohamedghanem-dev/Education-center-crm) | — | `TypeScript` | 2026-11-05 |
-| [**Gemini**](https://github.com/mohamedghanem-dev/Gemini) | — | `Java` | 2026-10-14 |
-| [**nt-code**](https://github.com/mohamedghanem-dev/nt-code) | — | `TypeScript` | 2026-09-22 |
-| [**lecture-ai**](https://github.com/mohamedghanem-dev/lecture-ai) | — | `Kotlin` | 2026-09-20 |
-<!--RECENT:END-->
-
----
-
-### 📊 Live stats
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamedghanem-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedghanem-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 <br/>
-<img src="https://streak-stats.demolab.com?user=mohamedghanem-dev&theme=tokyonight&hide_border=true"/>
-</p>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamedghanem-dev/mohamedghanem-dev/output/snake-dark.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/mohamedghanem-dev/mohamedghanem-dev/output/snake.svg"/>
-</picture>
-</p>
-
----
+<img src="./assets/h-contact.svg" alt="05 Let's build" width="100%"/>
 
 <div align="center">
-
-### 💬 Have a project in mind?
-
-**Website · Store · SaaS · Mobile app · Desktop software · Bot · Automation**
-
-<a href="mailto:mohamedghanemfs99@gmail.com?subject=Project%20inquiry"><img src="https://img.shields.io/badge/Email_me-22d3ee?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1020"/></a>
-<!-- Add when ready:
-<a href="https://linkedin.com/in/YOUR-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://wa.me/20XXXXXXXXXX"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
--->
-
-<sub>⭐ If something here helped you, a star on the repo is the best thank-you.</sub>
-
+<br/>
+<a href="mailto:mohamedghanemfs99@gmail.com?subject=Project%20inquiry"><img src="./assets/cta.svg" alt="Start a project with me: mohamedghanemfs99@gmail.com" width="520"/></a>
 </div>
