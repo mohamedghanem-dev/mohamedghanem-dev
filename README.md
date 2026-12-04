@@ -75,12 +75,12 @@ I'm **Mohamed Ghanem**, a Full-Stack Developer & Software Engineer from Egypt. I
 <!--RECENT:START-->
 | Project | What it is | Stack | Updated |
 |---|---|---|---|
+| [**hilink-control**](https://github.com/mohamedghanem-dev/hilink-control) | — | `Dart` | 2026-12-03 |
 | [**nitrocode**](https://github.com/mohamedghanem-dev/nitrocode) | The open source coding agent. | `TypeScript` | 2026-11-15 |
 | [**nitrocode-web**](https://github.com/mohamedghanem-dev/nitrocode-web) | — | `—` | 2026-11-15 |
 | [**qureo-bot**](https://github.com/mohamedghanem-dev/qureo-bot) | — | `Python` | 2026-11-10 |
 | [**Education-center-crm**](https://github.com/mohamedghanem-dev/Education-center-crm) | — | `TypeScript` | 2026-11-05 |
 | [**Gemini**](https://github.com/mohamedghanem-dev/Gemini) | — | `Java` | 2026-10-14 |
-| [**hilink-control**](https://github.com/mohamedghanem-dev/hilink-control) | — | `Dart` | 2026-09-27 |
 | [**nt-code**](https://github.com/mohamedghanem-dev/nt-code) | — | `TypeScript` | 2026-09-22 |
 | [**lecture-ai**](https://github.com/mohamedghanem-dev/lecture-ai) | — | `Kotlin` | 2026-09-20 |
 <!--RECENT:END-->
